@@ -1,4 +1,4 @@
-package ch.devprojects.dashboard.web;
+package ch.devprojects.dashboard.controller;
 
 import ch.devprojects.dashboard.dto.*;
 import org.springframework.web.bind.annotation.GetMapping;
